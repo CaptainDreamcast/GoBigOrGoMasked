@@ -1,0 +1,27 @@
+[Header]
+Sprites = game/OUTRO.sff
+
+[STORYSTART]
+
+[Image 1]
+anim = 1
+
+[Text 1]
+Speaker = " "
+Text = "You kil- you defeated all the evil bloggers that were making fatty foods more alluring than they really are, an offense punishable by death."
+
+[Image 1]
+anim = 2
+
+[Text 1]
+Speaker = " "
+Text = "As your job is over, you could now enjoy the carnival in Rio... but the anorexic models made you insecure about your rotundness."
+
+[Image 1]
+anim = 3
+
+[Text 1]
+Speaker = " "
+Text = "SUDDENLY, you feel someone has been shaking their head going it's not true, it's not true, and you decide you don't need to wear any masks and you can just accept yourself as you are. A heartwarming carnival happy end. Thanks a lot for playing! The end! Your super duper speedrun time is: "
+
+[Title]

@@ -1,0 +1,35 @@
+[Header]
+Sprites = game/INTRO.sff
+
+[STORYSTART]
+
+[Image 1]
+anim = 4
+
+[Text 1]
+Speaker = " "
+Text = " "
+
+
+[Image 1]
+anim = 1
+
+[Text 1]
+Speaker = " "
+Text = "As you know, you are the biggest hitman in the biz."
+
+[Image 1]
+anim = 2
+
+[Text 1]
+Speaker = " "
+Text = "They call you 47... pounds, because you keep telling people you want to lose 47 pounds."
+
+[Image 1]
+anim = 3
+
+[Text 1]
+Speaker = " "
+Text = "Your next target is a cabal of evil bloggers trying to mess with people's BMI and their league of anorexic sharpshooter models hiding in the carnival of rio de janeiro. Can you save the world, will you be able to GO BIG... OR GO MASKED?!"
+
+[Game]
